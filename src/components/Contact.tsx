@@ -48,7 +48,7 @@ export function Contact() {
     setServerError(null);
 
     try {
-      // Same /api/contact route as the floating modal → Zapier webhook.
+      // Same /api/contact route as the floating modal → Resend email.
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -106,8 +106,9 @@ export function Contact() {
                   Thank you — message received
                 </p>
                 <p className="type-prose mt-2 text-charcoal/65">
-                  I appreciate you reaching out. I&apos;ll review your note
-                  carefully and follow up if the project looks like a good fit.
+                  I appreciate you reaching out. A confirmation is on its way
+                  to your email, and I&apos;ll follow up if the project looks
+                  like a good fit.
                 </p>
               </div>
               <button

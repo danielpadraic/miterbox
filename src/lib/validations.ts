@@ -107,7 +107,7 @@ export const contactPayloadSchema = z
 
 export type ContactPayload = z.output<typeof contactPayloadSchema>;
 
-/** Shape posted to the Zapier webhook (exact field names). */
+/** Normalized inquiry payload used by /api/contact. */
 export function normalizeContactPayload(data: ContactPayload) {
   const message = (data.message ?? data.description ?? "").trim();
   return {

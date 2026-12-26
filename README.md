@@ -33,15 +33,17 @@ Open [http://localhost:3000](http://localhost:3000).
 | Logo | `public/logo.png` |
 | Contact delivery | `src/app/api/contact/route.ts` + `.env.local` |
 
-### Contact form (email + SMS)
+### Contact form (Resend email)
 
 The floating “Start a Conversation” button and the page contact section both post to `/api/contact`.
 
 1. Copy `.env.example` → `.env.local`
-2. Add your **Resend** API key + from-address
-3. Add your **Twilio** SID, auth token, Twilio from-number, and Phil’s phone number (`PHIL_PHONE_NUMBER`)
+2. Add your **Resend** API key (`RESEND_API_KEY`)
+3. Set `RESEND_FROM_EMAIL` to a verified domain address when you go live
+4. Inquiries go to `CONTACT_TO_EMAIL` (default `miterbox@gmail.com`) and CC `CONTACT_CC_EMAIL` (default `danielpadraic@gmail.com`)
+5. The person who submitted the form also receives a confirmation email
 
-In development, if keys are missing, submissions are logged to the server console so you can still test the UI.
+In development, if the API key is missing, submissions are logged to the server console.
 
 ### Optional project video
 

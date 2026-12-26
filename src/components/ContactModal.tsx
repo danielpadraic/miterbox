@@ -203,8 +203,9 @@ export function ContactModal() {
                     Thank you — message sent
                   </p>
                   <p className="type-prose text-charcoal/65">
-                    I appreciate you reaching out. Phil will review your note
-                    carefully and be in touch if it looks like a fit.
+                    I appreciate you reaching out. A confirmation is on its way
+                    to your email, and I&apos;ll be in touch if it looks like a
+                    fit.
                   </p>
                 </div>
               ) : (
