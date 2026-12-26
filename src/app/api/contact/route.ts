@@ -11,7 +11,7 @@ import {
 
 const DEFAULT_TO = "miterbox@gmail.com";
 const DEFAULT_CC = "danielpadraic@gmail.com";
-const DEFAULT_FROM = "MITERBOX <beth.t@example.com>";
+const DEFAULT_FROM = "MITERBOX <phil@miterboxidaho.com>";
 
 /**
  * POST /api/contact
@@ -21,7 +21,7 @@ const DEFAULT_FROM = "MITERBOX <beth.t@example.com>";
  * Required env:
  *   RESEND_API_KEY
  * Optional env:
- *   RESEND_FROM_EMAIL   default MITERBOX <beth.t@example.com>
+ *   RESEND_FROM_EMAIL   default MITERBOX <phil@miterboxidaho.com>
  *   CONTACT_TO_EMAIL    default miterbox@gmail.com
  *   CONTACT_CC_EMAIL    default danielpadraic@gmail.com
  */
