@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { BrandLogo } from "@/components/BrandLogo";
+import { CreatedByCredit } from "@/components/CreatedByCredit";
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -45,6 +46,7 @@ export function Footer() {
               Terms of Service
             </Link>
           </nav>
+          <CreatedByCredit className="mt-1 text-charcoal/40" />
         </div>
       </div>
     </footer>
